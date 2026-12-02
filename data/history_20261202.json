@@ -1,0 +1,49 @@
+{
+  "update_time": "2026-12-02 06:29:36",
+  "etf_signals": [
+    {
+      "symbol": "510050",
+      "name": "50ETF",
+      "date": "2026-12-02",
+      "close": 2.912,
+      "ma20": 2.8514,
+      "upper": 2.922058258354446,
+      "lower": 2.7807417416455538,
+      "z_score": 1.715298435350886,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    },
+    {
+      "symbol": "510300",
+      "name": "300ETF",
+      "date": "2026-12-02",
+      "close": 4.156,
+      "ma20": 4.0904,
+      "upper": 4.230313356647691,
+      "lower": 3.950486643352309,
+      "z_score": 0.9377231962947479,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    }
+  ],
+  "futures_signals": [
+    {
+      "symbol": "RU",
+      "name": "橡胶",
+      "date": "2026-12-01",
+      "close": 19110.0,
+      "ma20": 18921.75,
+      "upper": 19739.11595553209,
+      "lower": 18104.38404446791,
+      "z_score": 0.46062598699123225,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    }
+  ]
+}
