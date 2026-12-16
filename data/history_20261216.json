@@ -1,0 +1,20 @@
+{
+  "update_time": "2026-12-16 04:04:30",
+  "etf_signals": [],
+  "futures_signals": [
+    {
+      "symbol": "RU",
+      "name": "橡胶",
+      "date": "2026-12-15",
+      "close": 20225.0,
+      "ma20": 19280.75,
+      "upper": 20605.074157328527,
+      "lower": 17956.425842671473,
+      "z_score": 1.426010383899926,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    }
+  ]
+}

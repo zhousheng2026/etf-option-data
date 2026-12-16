@@ -1,35 +1,6 @@
 {
-  "update_time": "2026-12-15 15:54:33",
-  "etf_signals": [
-    {
-      "symbol": "510050",
-      "name": "50ETF",
-      "date": "2026-12-15",
-      "close": 2.846,
-      "ma20": 2.86785,
-      "upper": 2.9401746336428944,
-      "lower": 2.795525366357105,
-      "z_score": -0.6042201363337643,
-      "breakout_up": false,
-      "breakout_down": false,
-      "confirmed_up": false,
-      "confirmed_down": false
-    },
-    {
-      "symbol": "159915",
-      "name": "创业板ETF",
-      "date": "2026-12-15",
-      "close": 2.346,
-      "ma20": 2.35505,
-      "upper": 2.550055505995144,
-      "lower": 2.1600444940048558,
-      "z_score": -0.09281789202634254,
-      "breakout_up": false,
-      "breakout_down": false,
-      "confirmed_up": false,
-      "confirmed_down": false
-    }
-  ],
+  "update_time": "2026-12-16 04:04:30",
+  "etf_signals": [],
   "futures_signals": [
     {
       "symbol": "RU",
