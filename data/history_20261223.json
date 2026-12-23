@@ -1,31 +1,16 @@
 {
-  "update_time": "2026-12-23 01:56:56",
-  "etf_signals": [
-    {
-      "symbol": "159915",
-      "name": "创业板ETF",
-      "date": "2026-12-23",
-      "close": 2.296,
-      "ma20": 2.37695,
-      "upper": 2.5417650159229614,
-      "lower": 2.2121349840770383,
-      "z_score": -0.9823134081161408,
-      "breakout_up": false,
-      "breakout_down": false,
-      "confirmed_up": false,
-      "confirmed_down": false
-    }
-  ],
+  "update_time": "2026-12-23 16:15:52",
+  "etf_signals": [],
   "futures_signals": [
     {
       "symbol": "RU",
       "name": "橡胶",
-      "date": "2026-12-22",
-      "close": 20020.0,
-      "ma20": 19649.75,
-      "upper": 20861.249614440367,
-      "lower": 18438.250385559633,
-      "z_score": 0.6112259477210505,
+      "date": "2026-12-23",
+      "close": 19865.0,
+      "ma20": 19731.5,
+      "upper": 20743.918157835717,
+      "lower": 18719.081842164283,
+      "z_score": 0.26372502106320933,
       "breakout_up": false,
       "breakout_down": false,
       "confirmed_up": false,
