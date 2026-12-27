@@ -1,6 +1,63 @@
 {
-  "update_time": "2026-12-26 02:00:23",
-  "etf_signals": [],
+  "update_time": "2026-12-27 01:09:52",
+  "etf_signals": [
+    {
+      "symbol": "510050",
+      "name": "50ETF",
+      "date": "2026-12-25",
+      "close": 2.826,
+      "ma20": 2.86905,
+      "upper": 2.928242727149269,
+      "lower": 2.8098572728507314,
+      "z_score": -1.4545705891008904,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    },
+    {
+      "symbol": "510300",
+      "name": "300ETF",
+      "date": "2026-12-25",
+      "close": 3.978,
+      "ma20": 4.075950000000001,
+      "upper": 4.178182912611599,
+      "lower": 3.973717087388402,
+      "z_score": -1.9162126461588793,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    },
+    {
+      "symbol": "510500",
+      "name": "500ETF",
+      "date": "2026-12-25",
+      "close": 6.365,
+      "ma20": 6.5333,
+      "upper": 6.696619641388148,
+      "lower": 6.369980358611851,
+      "z_score": -2.0609890956105494,
+      "breakout_up": false,
+      "breakout_down": true,
+      "confirmed_up": false,
+      "confirmed_down": false
+    },
+    {
+      "symbol": "159915",
+      "name": "创业板ETF",
+      "date": "2026-12-25",
+      "close": 2.206,
+      "ma20": 2.36295,
+      "upper": 2.538368267067755,
+      "lower": 2.187531732932245,
+      "z_score": -1.789437355909784,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    }
+  ],
   "futures_signals": [
     {
       "symbol": "RU",
