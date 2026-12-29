@@ -1,0 +1,77 @@
+{
+  "update_time": "2026-12-29 04:07:09",
+  "etf_signals": [
+    {
+      "symbol": "510050",
+      "name": "50ETF",
+      "date": "2026-12-29",
+      "close": 2.834,
+      "ma20": 2.8600000000000003,
+      "upper": 2.915281099844338,
+      "lower": 2.8047189001556627,
+      "z_score": -0.9406469868802141,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    },
+    {
+      "symbol": "510300",
+      "name": "300ETF",
+      "date": "2026-12-29",
+      "close": 3.991,
+      "ma20": 4.05695,
+      "upper": 4.151316530641245,
+      "lower": 3.962583469358754,
+      "z_score": -1.3977413295127357,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    },
+    {
+      "symbol": "510500",
+      "name": "500ETF",
+      "date": "2026-12-29",
+      "close": 6.375,
+      "ma20": 6.51315,
+      "upper": 6.703218436428349,
+      "lower": 6.323081563571652,
+      "z_score": -1.4536869203117775,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    },
+    {
+      "symbol": "159915",
+      "name": "创业板ETF",
+      "date": "2026-12-29",
+      "close": 2.231,
+      "ma20": 2.33305,
+      "upper": 2.488704779966173,
+      "lower": 2.1773952200338273,
+      "z_score": -1.311235029495115,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    }
+  ],
+  "futures_signals": [
+    {
+      "symbol": "RU",
+      "name": "橡胶",
+      "date": "2026-12-28",
+      "close": 20385.0,
+      "ma20": 19953.75,
+      "upper": 20671.47942416725,
+      "lower": 19236.02057583275,
+      "z_score": 1.2017063407992787,
+      "breakout_up": false,
+      "breakout_down": false,
+      "confirmed_up": false,
+      "confirmed_down": false
+    }
+  ]
+}
